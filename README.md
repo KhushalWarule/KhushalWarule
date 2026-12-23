@@ -1,5 +1,5 @@
 
-# Hi, I'm Khushal Warule 👋
+# Hi, I'm Khushal Shantaram Warule 👋
 
 ### Software Developer | Problem Solver | Tech Enthusiast
 
