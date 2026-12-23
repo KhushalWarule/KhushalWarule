@@ -1,132 +1,143 @@
-<div align="center">
 
-# Hi 👋, I'm Khushal Warule
+# Hi, I'm Khushal Warule 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=4F8EF7&center=true&vCenter=true&width=700&lines=Final+Year+IT+Student;Full+Stack+Web+Developer;Java+%7C+JavaScript+%7C+Node.js;Always+Learning+New+Technologies;Open+to+Internship+Opportunities" alt="Typing SVG" />
+### Software Developer | Problem Solver | Tech Enthusiast
 
-<p>
-🎓 Final Year Information Technology Student <br>
-💻 Full Stack Web Developer <br>
-📍 Pune, Maharashtra, India <br>
-🚀 Open to Software Development Internships
-</p>
+🎓 B.E. Information Technology | NMIET, Pune (2023–2027)
 
-</div>
+💻 Passionate about software development, full-stack development and building practical applications.
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🌱 Currently learning **MERN Stack**
-- 💻 Passionate about **Web Development & Problem Solving**
-- ☁️ Exploring **Cloud & AI**
-- 🎯 Goal: Become a Software Engineer at a Product-Based Company
-- 📫 Email: **your-email@example.com**
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/khushal-warule-781329292/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/KhushalWarule"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://khushalwarule.github.io/my_Portfolio-/"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-<a href="mailto:khushalwarule2005@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+- 🎓 Pursuing B.E. in Information Technology at NMIET, Pune.
+- 💼 Completed a Software Development Internship at Tata Motors Passenger Vehicles Ltd., Pune.
+- 🚀 Worked on industrial utility monitoring dashboard modules using Python, FastAPI and JavaScript.
+- 🤖 Developing SkillMap AI, an AI-powered student skill assessment and career guidance platform.
+- 🌱 Continuously learning Data Structures, Algorithms, Full-Stack Development and AI technologies.
+- 🎯 Aspiring Software Developer.
 
 ---
 
-# 💻 Tech Stack
+## 🎓 Education
 
-### Languages
+**B.E. Information Technology**  
+NMIET, Pune | 2023–2027  
+CGPA: 8.0
 
+**HSC**  
+Shri Mahalsakant Vidyalaya & Jr. College, Akurdi | 2021–2023  
+Percentage: 72%
+
+**SSC**  
+Dnyandeep Vidyalaya, Rupenagar, Talawade | 2021  
+Percentage: 89%
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,python,c,cpp"/>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp" />
 </p>
 
-### Frontend
-
+### Frontend Development
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
-### Backend
-
+### Backend Development
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 </p>
 
-### Database
-
+### Database & Tools
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql"/>
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode" />
 </p>
 
 ---
 
-# 📊 GitHub Stats
+## 💼 Internship Experience
+
+### Software Development Intern
+**Tata Motors Passenger Vehicles Ltd. | Pune**
+
+**Department:** Technical Services
+
+- Enhanced an existing industrial utility monitoring dashboard.
+- Developed and integrated Compressor and Gas modules.
+- Implemented analytical graphs and parameter-selection features.
+- Worked with Python, FastAPI, SQLite, JavaScript and Jinja2.
+- Performed debugging, testing and interface improvements.
+- Gained practical exposure to industrial operations and software applications.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Utility Management and Equipment Monitoring System
+
+Industrial utility monitoring dashboard enhancement developed during my internship.
+
+**Tech Stack:** Python, FastAPI, HTML, CSS, JavaScript, SQLite, Jinja2.
+
+### 2. SkillMap AI
+
+AI-powered student skill assessment and career guidance platform with personalized recommendations.
+
+**Tech Stack:** React, JavaScript, Node.js, Java, SQL and APIs.
+
+**Status:** Working Prototype – Under Development.
+
+### 3. GFM Management System
+
+A web-based college management platform featuring student and faculty information, events, notices and administrative functionality.
+
+**Tech Stack:** HTML, CSS, JavaScript.
+
+🔗 [Live Demo](https://khushalwarule.github.io/GFM-Demo/)
+
+---
+
+## 🏆 Certifications & Achievements
+
+- Apna College – Data Structures and Algorithms in Java.
+- HackerRank – Problem Solving (Basic).
+- L&T EduTech – Data Analysis Made Easy: A Python Guide.
+- Qualified Smart India Hackathon internal college selection round as Team Leader.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KhushalWarule&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhushalWarule&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://github-readme-stats.vercel.app/api?username=KhushalWarule&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhushalWarule&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 🔗 Connect With Me
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=KhushalWarule&theme=tokyonight&hide_border=true"/>
-
+<p>
+  <a href="https://www.linkedin.com/in/khushal-warule-781329292/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/KhushalWarule">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://leetcode.com/u/KhushalWarule/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
 </p>
 
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=KhushalWarule&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
-
-</p>
+🌐 **Portfolio:** Add your deployed portfolio URL here.
 
 ---
 
-# 📌 Featured Projects
+### 💡 Building | Learning | Improving
 
-| Project | Tech |
-|---------|------|
-| 🌍 NGO Awareness Website | HTML, CSS, JavaScript |
-| 🎓 College Management System | HTML, CSS, JS |
-| 💼 Portfolio Website | React / HTML / CSS |
-| 📊 Student Dashboard | Node.js, MongoDB |
-
----
-
-# 📈 Profile Views
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=KhushalWarule&style=for-the-badge&color=blue"/>
-
-</p>
-
----
-
-<div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-*"Code • Learn • Build • Grow"*
-
-</div>
+⭐ Thanks for visiting my GitHub profile!
